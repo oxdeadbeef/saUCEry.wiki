@@ -179,3 +179,10 @@ Key Slot 7: DISABLED
 Now I have 2 ALUs assigned to the same parition. 
 
 I usually then add in a third key. Which can be whatever as a *simple* key thats easy to remember.. like `atgames` or `admin`. Just for ease of use and not having to keep track of the UUIDs
+ 
+## Unmounting the partition
+
+```
+$ sudo umount /mnt
+$ sudo cryptsetup luksClose usbluks
+```
